@@ -1,0 +1,23 @@
+# secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.p12
+*.keystore
+*.jks
+
+# build leftovers
+__pycache__/
+node_modules/
+*.blend1
+/film/
+/door/
+/seed/
+*.mid
+*.wav
+!/trumpet-samples/*.wav
+*.npy
+fx.json
+.DS_Store
